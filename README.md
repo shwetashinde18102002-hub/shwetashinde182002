@@ -25,6 +25,5 @@ I'm a **B.Tech fresher** passionate about **web development** and learning new t
 ---
 
 ## 📫 Connect with me
-- Email: [your email]  
-- Portfolio: [your website link]  
-- GitHub: [your GitHub link]
+- Email: shwetashinde18102002@gmail.com  
+
